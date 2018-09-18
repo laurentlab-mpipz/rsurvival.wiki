@@ -35,16 +35,16 @@ Argument      |Description
 ## Seealso
 
 
- For more detail, see `link{AnalyseSplittedExpt}` which this function
+ For more detail, see [`AnalyseSplittedExpt`](AnalyseSplittedExpt) which this function
  bind.
 
 
 ## Examples
 
 ```r 
- PermutSurv(gt, c(TRUE, TRUE, FALSE, ...))
- PermutSurv(gt, survival, verbose = FALSE)
- PermutSurv(gt, survival, odded.lives = c("HETERO" = 32, "HOMOREF" = 18, ...
+ PermutRandSurv(gt, c(TRUE, TRUE, FALSE, ...))
+ PermutRandSurv(gt, survival, verbose = FALSE)
+ PermutRandSurv(gt, survival, odded.lives = c("HETERO" = 32, "HOMOREF" = 18, ...
  ), odded.samples = list("HETERO" = c(1,3,7,45,141), ...)))
  ``` 
 

@@ -31,8 +31,8 @@ Argument      |Description
 ## Seealso
 
 
- For more detail, see `link{AnalyseSplittedExpt}` or
- `link{CalcProbsSelection}` which can provide you a probs data frame.
+ For more detail, see [`AnalyseSplittedExpt`](AnalyseSplittedExpt) or
+ [`CalcProbsSelection`](CalcProbsSelection) which can provide you a probs data frame.
 
 
 ## Examples
