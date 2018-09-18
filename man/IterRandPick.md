@@ -37,8 +37,8 @@ Argument      |Description
 ## Seealso
 
 
- For more detail, see `link{PermutSurv}` and
- `link{CountSignSnps}` which this function bind.
+ For more detail, see [`PermutSurv`](PermutSurv) and
+ [`CountSignSnps`](CountSignSnps) which this function bind.
 
 
 ## Examples
