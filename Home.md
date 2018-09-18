@@ -8,7 +8,7 @@ Feel free to read these short _how to.s_ which cover the basic use cases of rsur
 We suggest you to go through them in this particular order but you can also go straight to the specific page which interests you.
 
 1. [How to get a genotype matrix](How-to-get-a-genotype-matrix)
-2. [How to calculate frequencies of genotypes](How_to_calculate_frequencies_of_genotypes)
+2. [How to calculate frequencies of genotypes](How-to-calculate-frequencies-of-genotypes)
 
 ## Documentation
 
