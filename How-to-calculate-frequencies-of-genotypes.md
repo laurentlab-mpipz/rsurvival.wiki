@@ -1,6 +1,6 @@
 If you have followed the previous [tutorial](How-to-get-a-genotype-matrix), you now have a genotype matrix with one variant per rows and one sample per columns. But now that you have access to this huge matrix containing strings of characters (e.g. _"1|0"_), you may want to know how much of each type of genotype you have for a single variant.
 
-# 1. Calculate frequencies for a single variant
+# Calculate frequencies for a single variant
 
 If you want to quantify each types of genotype for a single variant, wether it is absolute counting or relative frequencies, you could do :  
 ```r
@@ -28,7 +28,7 @@ freq.al.REF     freq.al.ALT freq.al.MISSVAL  count.al.TOTAL
  0.22330097      0.77669903      0.05504587    218.00000000
 ```
 
-# 2. Apply to an entire genotype matrix
+# Apply to an entire genotype matrix
 
 You can apply the `CalcFreqVariant()` function to an entire genotype matrix this way :   
 
