@@ -21,7 +21,7 @@ Object size: 9.1 Mb
 *****        *****         *****
 ```
 
-This function comes with multiple options and settings which you can find on its [dedicated wiki page](../LoadVcf).
+This function comes with multiple options and settings which you can find on its [dedicated wiki page](LoadVcf).
 
 ## Another solution
 
@@ -58,7 +58,7 @@ scaffold00016_25017436 "0/0" "0/0" "0/0" "0/0" "0/0" "0/0" "0/0" "0/0" "0/0"
 
 ```
 
-You can learn about all the options and settings of this function on its [dedicated wiki page](../ExtractGt).
+You can learn about all the options and settings of this function on its [dedicated wiki page](ExtractGt).
 
 ## Another solution
 
