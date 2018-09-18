@@ -1,4 +1,4 @@
-# `ExtractGt`: A function to extract a genotype from a vcfR::VCF object.
+# Function `rsurvival::ExtractGt`
 
 ## Description
 

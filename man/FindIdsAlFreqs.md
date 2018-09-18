@@ -1,4 +1,4 @@
-# `FindIdsAlFreqs`: A function to find the ids of freq.al columns in a frequency matrix.
+# Function `rsurvival::FindIdsAlFreqs`
 
 ## Description
 

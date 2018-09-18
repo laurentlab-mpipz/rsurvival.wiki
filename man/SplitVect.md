@@ -1,5 +1,4 @@
-# `SplitVect`: A function to split a vector into two vectors according to a survival
- logical vector
+# Function `rsurvival::SplitVect`
 
 ## Description
 

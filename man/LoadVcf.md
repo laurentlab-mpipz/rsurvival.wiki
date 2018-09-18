@@ -1,5 +1,4 @@
-# `LoadVcf`: A function to get a filtered (and possibly splitted) vcfR::VCF object from
- a VCF file.
+# Function `rsurvival::LoadVcf`
 
 ## Description
 
@@ -39,8 +38,8 @@ Argument      |Description
 ## Seealso
 
 
- For more information, see [`SplitVcf`](SplitVcf.html) ,
- [`RmNonBiallelics`](RmNonBiallelics.html) and [`RmIndels`](RmIndels.html) which this
+ For more information, see [`SplitVcf`](SplitVcf) ,
+ [`RmNonBiallelics`](RmNonBiallelics) and [`RmIndels`](RmIndels) which this
  function bind.
 
 

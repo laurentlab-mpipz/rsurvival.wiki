@@ -1,4 +1,4 @@
-# `IsAtLeastNARatio`: A function to check if the ratio of NA in a vector is over a threshold.
+# Function `rsurvival::IsAtLeastNARatio`
 
 ## Description
 

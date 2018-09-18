@@ -1,5 +1,4 @@
-# `OmitPoorVariants`: A function to remove rows with a high ratio of missing data from a
- dataframe. (e.g. variants from genotype)
+# Function `rsurvival::OmitPoorVariants`
 
 ## Description
 
@@ -38,7 +37,7 @@ Argument      |Description
 ## Seealso
 
 
- [`OmitPoorSamples`](OmitPoorSamples.html) 
+ [`OmitPoorSamples`](OmitPoorSamples) 
 
 
 ## Examples

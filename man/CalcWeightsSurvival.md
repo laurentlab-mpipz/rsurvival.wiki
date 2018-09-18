@@ -1,5 +1,4 @@
-# `CalcWeightsSurvival`: A function to calculate odds for positive selection from observed selection
- frequencies using MWNCHHypergeo model.
+# Function `rsurvival::CalcWeightsSurvival`
 
 ## Description
 
@@ -34,7 +33,7 @@ Argument      |Description
 ## Seealso
 
 
- For more information, see [`FindIdsGtCounts`](FindIdsGtCounts.html) which this
+ For more information, see [`FindIdsGtCounts`](FindIdsGtCounts) which this
  function binds.
 
 

@@ -1,4 +1,4 @@
-# `RmNonBiallelics`: A function to remove non-biallelic variants from a vcfR::VCF object
+# Function `rsurvival::RmNonBiallelics`
 
 ## Description
 

@@ -1,4 +1,4 @@
-# `SliceDfColumns`: A function to slice data frames without loosing column names
+# Function `rsurvival::SliceDfColumns`
 
 ## Description
 

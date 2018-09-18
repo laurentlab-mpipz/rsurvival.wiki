@@ -1,5 +1,4 @@
-# `CountSignSnps`: A function to count snps with a low probability of being due to a neutral
- model
+# Function `rsurvival::CountSignSnps`
 
 ## Description
 

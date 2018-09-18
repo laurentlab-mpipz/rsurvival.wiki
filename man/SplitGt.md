@@ -1,5 +1,4 @@
-# `SplitGt`: A function to split a genotype matrix two genotype matrix according to a
- logical vector
+# Function `rsurvival::SplitGt`
 
 ## Description
 

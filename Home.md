@@ -1,1 +1,22 @@
-Welcome to the rsurvival wiki!
+#Welcome to the **rsurvival** wiki !
+
+Here you will find tutorials as well as documentation to help in your first steps with this package.
+
+## Step-by-step tutorials
+
+Feel free to read these short _how to.s_ which cover the basic use cases of rsurvival.
+We suggest you to go through them in this particular order but you can also go straight to the specific page which interests you.
+
+1. [How to get a genotype matrix](How_to_get_a_genotype_matrix)
+2. [How to calculate frequencies of genotypes](How_to_calculate_frequencies_of_genotypes)
+
+## Documentation
+
+All the manuals of our packages are accessible through the standard help of R.
+```R
+?rsurvival::AnalyseExpt
+```
+
+Although, the whole documentation is duplicated here for more convenience.
+You can access it using the pages browser on your right.
+During your journey along the tutorials, links to those pages will be provided. 

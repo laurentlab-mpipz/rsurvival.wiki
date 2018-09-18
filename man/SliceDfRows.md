@@ -1,4 +1,4 @@
-# `SliceDfRows`: A function to slice data frames without loosing row names
+# Function `rsurvival::SliceDfRows`
 
 ## Description
 

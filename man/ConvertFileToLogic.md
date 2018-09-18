@@ -1,5 +1,4 @@
-# `ConvertFileToLogic`: A function to turn a file into a logical vector. Useful for making a
- survivals vector to split your data in two parts.
+# Function `rsurvival::ConvertFileToLogic`
 
 ## Description
 

@@ -1,4 +1,4 @@
-# `RmIndels`: A function to remove indel variants from a vcfR::VCF object
+# Function `rsurvival::RmIndels`
 
 ## Description
 

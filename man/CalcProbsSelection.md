@@ -1,5 +1,4 @@
-# `CalcProbsSelection`: A function to calculate probabilities that observed frequencies are due to
- positive selection using MWNCHHypergeo model.
+# Function `rsurvival::CalcProbsSelection`
 
 ## Description
 
@@ -40,8 +39,8 @@ Argument      |Description
 ## Seealso
 
 
- For more information, see [`CalcWeightsSurvival`](CalcWeightsSurvival.html) and
- [`FindIdsGtCounts`](FindIdsGtCounts.html) wich this function binds.
+ For more information, see [`CalcWeightsSurvival`](CalcWeightsSurvival) and
+ [`FindIdsGtCounts`](FindIdsGtCounts) wich this function binds.
 
 
 ## Examples

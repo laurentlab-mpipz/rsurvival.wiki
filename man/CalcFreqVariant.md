@@ -1,4 +1,4 @@
-# `CalcFreqVariant`: A function to count occurences of genotypes in a variant vector.
+# Function `rsurvival::CalcFreqVariant`
 
 ## Description
 
@@ -46,7 +46,7 @@ Argument      |Description
 ## Seealso
 
 
- [`CalcFreqGt`](CalcFreqGt.html) which bind this function
+ [`CalcFreqGt`](CalcFreqGt) which bind this function
 
 
 ## Examples

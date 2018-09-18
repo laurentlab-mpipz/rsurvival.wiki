@@ -1,6 +1,4 @@
-# `AnalyseSplittedExpt`: A function to analyse a selection experiment, including observed frequencies
- of genotype and probabilities that they are due to random picking and
- positive selection.
+# Function `rsurvival::AnalyseSplittedExpt`
 
 ## Description
 
@@ -41,8 +39,8 @@ Argument      |Description
 ## Seealso
 
 
- For more information, see [`CalcProbsSelection`](CalcProbsSelection.html) and
- [`CalcFreqGt`](CalcFreqGt.html) which this function bind.
+ For more information, see [`CalcProbsSelection`](CalcProbsSelection) and
+ [`CalcFreqGt`](CalcFreqGt) which this function bind.
 
 
 ## Examples

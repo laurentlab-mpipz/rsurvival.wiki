@@ -1,4 +1,4 @@
-# `CensorLowDepth`: A function to replace genotype data with low depth by NA
+# Function `rsurvival::CensorLowDepth`
 
 ## Description
 

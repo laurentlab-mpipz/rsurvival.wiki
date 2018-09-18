@@ -1,4 +1,4 @@
-# `CalcFreqGt`: A function to count occurences of genotypes in a genotype matrix.
+# Function `rsurvival::CalcFreqGt`
 
 ## Description
 
@@ -47,7 +47,7 @@ Argument      |Description
 ## Seealso
 
 
- [`CalcFreqVariant`](CalcFreqVariant.html) which this function bind
+ [`CalcFreqVariant`](CalcFreqVariant) which this function bind
 
 
 ## Examples

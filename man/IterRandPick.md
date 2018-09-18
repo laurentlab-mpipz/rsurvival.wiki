@@ -1,5 +1,4 @@
-# `IterRandPick`: A function to iterate significant snps counting in a genotype matrx with a
- random permutation of the survival vector
+# Function `rsurvival::IterRandPick`
 
 ## Description
 

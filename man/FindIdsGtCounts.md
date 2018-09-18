@@ -1,4 +1,4 @@
-# `FindIdsGtCounts`: A function to find the ids of counts.gt columns in a frequency matrix.
+# Function `rsurvival::FindIdsGtCounts`
 
 ## Description
 

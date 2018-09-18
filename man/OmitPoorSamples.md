@@ -1,5 +1,4 @@
-# `OmitPoorSamples`: A function to remove columns with a high ratio of missing data from a
- dataframe. (e.g. samples from genotype)
+# Function `rsurvival::OmitPoorSamples`
 
 ## Description
 
@@ -38,7 +37,7 @@ Argument      |Description
 ## Seealso
 
 
- [`OmitPoorVariants`](OmitPoorVariants.html) 
+ [`OmitPoorVariants`](OmitPoorVariants) 
 
 
 ## Examples

@@ -1,6 +1,4 @@
-# `PermutRandSurv`: A function to calculate probabilities of neutral model and positive
- selection model from a genotype matrix whit a randomly shuffled survival
- vector
+# Function `rsurvival::PermutRandSurv`
 
 ## Description
 

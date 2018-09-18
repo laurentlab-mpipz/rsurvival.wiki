@@ -1,5 +1,4 @@
-# `CalcOddedPick`: A function to calculate the number of picked lives per categories of samples
- according to MWNCHypergeo model.
+# Function `rsurvival::CalcOddedPick`
 
 ## Description
 

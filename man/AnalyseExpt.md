@@ -1,6 +1,4 @@
-# `AnalyseExpt`: A function to analyse a selection experiment, including observed frequencies
- of genotype and probabilities that they are due to random picking and
- positive selection.
+# Function `rsurvival::AnalyseExpt`
 
 ## Description
 
@@ -41,7 +39,7 @@ Argument      |Description
 ## Seealso
 
 
- For more information, see [`AnalyseSplittedExpt`](AnalyseSplittedExpt.html) which
+ For more information, see [`AnalyseSplittedExpt`](AnalyseSplittedExpt) which
  this function bind.
 
 

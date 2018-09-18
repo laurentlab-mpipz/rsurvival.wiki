@@ -1,5 +1,4 @@
-# `SplitVcf`: A function to split a vcfR::VCF object in two vcfR::VCF object according to
- a logical vector
+# Function `rsurvival::SplitVcf`
 
 ## Description
 
