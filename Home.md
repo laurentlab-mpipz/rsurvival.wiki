@@ -1,4 +1,4 @@
-# Welcome to the **rsurvival** wiki !
+# Welcome to the *rsurvival* wiki !
 
 Here you will find tutorials as well as documentation to help in your first steps with this package.
 
