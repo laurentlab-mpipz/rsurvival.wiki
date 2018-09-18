@@ -36,7 +36,7 @@ Argument      |Description
 ## Seealso
 
 
- For more detail, see `link{IterRandPick}` which binds this
+ For more detail, see [`IterRandPick`](IterRandPick) which binds this
  function
 
 
