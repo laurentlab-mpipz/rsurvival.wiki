@@ -1,23 +1,21 @@
-If you have follow the previous [tutorial](How-to-get-a-genotype-matrix), you now have a genotype matrix wiith one variant per rows and on sample per columns. But now that you have access to this huge matrix containing character strings (e.g. _"1/0"_), you may want to know how much of each type of genotype you have for a single variant.
+If you have followed the previous [tutorial](How-to-get-a-genotype-matrix), you now have a genotype matrix with one variant per rows and one sample per columns. But now that you have access to this huge matrix containing strings of characters (e.g. _"1|0"_), you may want to know how much of each type of genotype you have for a single variant.
 
 # 1. Calculate frequencies for a single variant
 
-If you want to quantify each type of genotype for a single variant, wether it is absolute counting or relative frequency, you could do :  
-
+If you want to quantify each types of genotype for a single variant, wether it is absolute counting or relative frequencies, you could do :  
 ```r
 variant <- gt[1, ]
 f.variant <- rsurvival::CalcFreqVariant(variant)
 ```  
 
 The content of `f.variant` is a matrix of frequencies about the specific variant we provided as the first parameter :  
-
 ```
 > f.variant
 count.gt.HOMOREF  count.gt.HETERO count.gt.HOMOALT count.gt.MISSVAL count.gt.TOTAL
                9               28               66                6            109
 ```
-This function comes with multiple options and settings wich you can learn more about in its documentation page. Here is an other example with different settings :   
 
+This function comes with multiple options and settings wich you can learn more about in its documentation page. Here is an other example with different settings :   
 ```r
 variant <- gt[1, ]
 f.variant <- rsurvival::CalcFreqVariant(variant, genotypic = FALSE, allelic = TRUE, abolute = FALSE)
@@ -37,7 +35,7 @@ You can apply the `CalcFreqVariant()` function to an entire genotype matrix this
 ```r
 f.gt <- rsurvival::CalcFreqGt(gt)
 ```
-This function binds `CalcFreqVariant()`, therefore it will have the exact same behaviour, but applied to the entire genotype matrix. This means that the output is a matrix of frequencies :   
+This function binds `CalcFreqVariant()`. Therefore, it will have the exact same behaviour, but applied to the entire genotype matrix. This means that the output is a matrix of frequencies :   
 
 ```
 > head(f.gt)
@@ -52,4 +50,4 @@ scaffold00016_25017436              101               6                1        
 
 # What's next ? 
 
-You want split you data in two different groups to dissociate the survivers from the rest of the population ? Then, you may want to follow our [How to split my data](How-to-split-my-data) guide.
+You want split your data in two different groups to dissociate the survivers from the rest of the population ? Then, you may want to follow our [How to split my data](How-to-split-my-data) guide.
