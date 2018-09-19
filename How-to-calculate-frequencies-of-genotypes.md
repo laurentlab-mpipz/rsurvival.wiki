@@ -1,4 +1,4 @@
-If you have followed the previous [tutorial](How-to-get-a-genotype-matrix), you now have a genotype matrix with one variant per rows and one sample per columns. But now that you have access to this huge matrix containing strings of characters (e.g. _"1|0"_), you may want to know how much of each type of genotype you have for a single variant.
+If you have followed the [previous tutorial](How-to-get-a-genotype-matrix), you now have a genotype matrix with one variant per rows and one sample per columns. But now that you have access to this huge matrix containing strings of characters (e.g. _"1|0"_), you may want to know how much of each type of genotype you have for a single variant.
 
 # Calculate frequencies for a single variant
 
@@ -15,7 +15,7 @@ count.gt.HOMOREF  count.gt.HETERO count.gt.HOMOALT count.gt.MISSVAL count.gt.TOT
                9               28               66                6            109
 ```
 
-This function comes with multiple options and settings wich you can learn more about in its documentation page. Here is an other example with different settings :   
+This function comes with multiple options and settings wich you can learn more about on its [documentation page](CalcFreqVariant). Here is an other example with different settings :   
 ```r
 variant <- gt[1, ]
 f.variant <- rsurvival::CalcFreqVariant(variant, genotypic = FALSE, allelic = TRUE, abolute = FALSE)
@@ -48,6 +48,7 @@ scaffold00016_25017434              107               1                0        
 scaffold00016_25017436              101               6                1                1            109
 ```
 
+You can find more information about this function ont its [dedicated wiki page](CalcFreqGt).
 # What's next ? 
 
 You want split your data in two different groups to dissociate the survivers from the rest of the population ? Then, you may want to follow our [How to split my data](How-to-split-my-data) guide.
