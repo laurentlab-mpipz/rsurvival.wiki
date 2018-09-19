@@ -1,6 +1,6 @@
 # Welcome to the *rsurvival* wiki !
 
-Here you will find tutorials as well as documentation to help in your first steps with this package.
+Here you will find tutorials and documentation to help you in your first steps with this package.
 
 ## Step-by-step tutorials
 
