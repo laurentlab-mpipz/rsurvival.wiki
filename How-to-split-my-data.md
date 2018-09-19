@@ -89,6 +89,11 @@ For instance :
  
 You can find if a specific function embed this feature by looking at its documentation.
 
+# Slicing into a data frame
+
+In some particular cases, you may need to slice into a data frame. For its inner workings, _rsurvival_ have functions which achieve this. If you feel the need to use them, feel free to check the [SliceDfRows](SliceDfRows) and [SliceDfColumns](SliceDfColumns) documentation.
+
+
 # What's next ?
 
 Now you are ready to analyse your data to know wether your survival vector is due to positive selection or not. To jump to the next tutorial, [click here](How-to-analyse-my-data).
