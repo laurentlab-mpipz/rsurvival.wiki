@@ -68,3 +68,6 @@ You could also use a [vcfR](https://github.com/knausb/vcfR) function to achieve 
 
 But, again, you will not have access to the full features of `ExtractGt()`.
 
+# What's next ?
+
+Now that you have extracted the genotype matrix out of your VCF file, you are ready to process all kinds of statistical analysis on your data with R. Let's start with [calculating genotypes frequency](How-to-calculate-frequencies-of-genotypes) in your matrix.
