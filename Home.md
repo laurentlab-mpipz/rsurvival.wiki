@@ -9,7 +9,8 @@ We suggest you to go through them in this particular order but you can also go s
 
 1. [How to get a genotype matrix](How-to-get-a-genotype-matrix)
 2. [How to calculate frequencies of genotypes](How-to-calculate-frequencies-of-genotypes)
-3. [How to split my data](https://github.com/laurentlab-mpipz/rsurvival/wiki/How-to-split-my-data)
+3. [How to split my data](How-to-split-my-data)
+4. [How to analyse my data](How-to-analyse-my-data)
 
 ## Documentation
 
