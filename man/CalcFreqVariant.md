@@ -52,9 +52,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- CalcFreqVariant(variant)
- CalcFreqVariant(variant, genotypic = FALSE, allelic = TRUE)
- CalcFreqVariant(variant, absolute = FALSE, percentage = TRUE)
- CalcFreqVariant(variant, totals= FALSE, min.freq.al = 0.15)
+ list("\n", "CalcFreqVariant(variant)\n", "CalcFreqVariant(variant, genotypic = FALSE, allelic = TRUE)\n", "CalcFreqVariant(variant, absolute = FALSE, percentage = TRUE)\n", "CalcFreqVariant(variant, totals= FALSE, min.freq.al = 0.15)\n") 
  ``` 
 

@@ -30,8 +30,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- SliceDfColumns(df, 1)
- SliceDfColumns(df, 1:5)
- SliceDfColumns(df, c(1,3,5))
+ list("\n", "SliceDfColumns(df, 1)\n", "SliceDfColumns(df, 1:5)\n", "SliceDfColumns(df, c(1,3,5))\n") 
  ``` 
 

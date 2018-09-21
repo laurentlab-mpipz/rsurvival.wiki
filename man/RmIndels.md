@@ -29,7 +29,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- RmIndels(vcf)
- RmIndels(vcf, verbose = FALSE)
+ list("\n", "RmIndels(vcf)\n", "RmIndels(vcf, verbose = FALSE)\n") 
  ``` 
 

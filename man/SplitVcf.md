@@ -34,7 +34,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- SplitVcf(vcf, c(TRUE, TRUE, FALSE, ...))
- SplitVcf(vcf, survival.vector, verbose = FALSE)
+ list("\n", "SplitVcf(vcf, c(TRUE, TRUE, FALSE, ...))\n", "SplitVcf(vcf, survival.vector, verbose = FALSE)\n") 
  ``` 
 

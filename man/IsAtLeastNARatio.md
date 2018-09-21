@@ -29,6 +29,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- IsAboveNARatio(vector, 0.2)
+ list("\n", "vector.true  <- c(NA, 1:3) \n", "vector.false <- c(NA, 1:5) \n", "IsAboveNARatio(vector.true, 0.2)\n") 
  ``` 
 

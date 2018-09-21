@@ -38,7 +38,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- CountSignSnps(probs)
- CountSignSnps(probs, max.p.neutral = 0.05)
+ list("\n", "CountSignSnps(probs)\n", "CountSignSnps(probs, max.p.neutral = 0.05)\n") 
  ``` 
 

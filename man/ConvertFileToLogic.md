@@ -34,7 +34,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- ConvertFileToLogic("myFile.txt")
- ConvertFileToLogic("myFile.txt", type = "character")
+ list("\n", "ConvertFileToLogic(\"myFile.txt\")\n", "ConvertFileToLogic(\"myFile.txt\", type = \"character\")\n") 
  ``` 
 

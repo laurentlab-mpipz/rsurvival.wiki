@@ -39,15 +39,13 @@ Argument      |Description
 ## Seealso
 
 
- For more information, see [`CalcWeightsSurvival`](CalcWeightsSurvival) and
+ For more information, see [`CalcWeightsPredation`](CalcWeightsPredation) and
  [`FindIdsGtCounts`](FindIdsGtCounts) wich this function binds.
 
 
 ## Examples
 
 ```r 
- f.alive <- c(17, 3, 15, 1, 36)
- f.all   <- c(24, 5, 22, 2, 53)
- CalcProbsSelection(f.alive, f.all)
+ list("\n", "f.alive <- c(17, 3, 15, 1, 36)\n", "f.all   <- c(24, 5, 22, 2, 53)\n", "CalcProbsSelection(f.alive, f.all)\n") 
  ``` 
 

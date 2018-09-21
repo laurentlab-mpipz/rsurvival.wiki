@@ -11,9 +11,9 @@
 ## Usage
 
 ```r
-AnalyseExpt(gt, survival, min.freq.al = NULL, location.cols = TRUE,
-  deltas = TRUE, p.values = TRUE, genotypic = FALSE,
-  backup.path = NULL)
+AnalyseExpt(gt, survival, population = NULL, min.freq.al = NULL,
+  location.cols = TRUE, deltas = TRUE, p.values = TRUE,
+  genotypic = FALSE, backup.path = NULL)
 ```
 
 
@@ -23,6 +23,7 @@ Argument      |Description
 ------------- |----------------
 ```gt```     |     A genotype data frame of your original population
 ```survival```     |     A logical vector. TRUE survived the experiment, FALSE died
+```population```     |     A logical vector. TRUE belong to pop1, FALSE belong to pop2. A M&C FST estimation will be included in the result.
 ```min.freq.al```     |     Optional. Numeric from 0 to 1. Variants with MAF under this threshold will be ommited.
 ```location.cols```     |     If TRUE, adds two columns to the result, which are the scaffold name and the locus name as factors (deafult is FALSE)
 ```deltas```     |     If TRUE (default), include columns of differencies between relative allelic frequencies after selection and before selection in the result. Positive value means that the allele is more common in the survivers population.
@@ -46,9 +47,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- AnalyseExpt(gt, survival)
- AnalyseExpt(gt, survival, min.freq.al = 0.1, location.cols = FALSE)
- AnalyseExpt(gt, survival, deltas = FALSE, p.values = FALSE)
- AnalyseExpt(gt, survival, backup.path = "example.csv")
+ list("\n", "AnalyseExpt(gt, survival)\n", "AnalyseExpt(gt, survival, min.freq.al = 0.1, location.cols = FALSE)\n", "AnalyseExpt(gt, survival, deltas = FALSE, p.values = FALSE)\n", "AnalyseExpt(gt, survival, backup.path = \"example.csv\")\n") 
  ``` 
 

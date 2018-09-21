@@ -10,7 +10,7 @@
 ## Usage
 
 ```r
-SplitVect(vect, survival)
+SplitVect(vect, survival, verbose = TRUE)
 ```
 
 
@@ -34,7 +34,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- SplitGt(gt, c(TRUE, TRUE, FALSE, ...))
- SplitGt(gt, survival.vector, verbose = FALSE)
+ list("\n", "SplitGt(gt, c(TRUE, TRUE, FALSE, ...))\n", "SplitGt(gt, survival.vector, verbose = FALSE)\n") 
  ``` 
 

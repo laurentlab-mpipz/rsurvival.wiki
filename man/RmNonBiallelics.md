@@ -29,7 +29,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- RmNonBiallelics(vcf)
- RmNonBiallelics(vcf, verbose = FALSE)
+ list("\n", "RmNonBiallelics(vcf)\n", "RmNonBiallelics(vcf, verbose = FALSE)\n") 
  ``` 
 

@@ -29,6 +29,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- FindIdsAlFeqs(freq)
+ list("\n", "FindIdsAlFeqs(freq)\n") 
  ``` 
 

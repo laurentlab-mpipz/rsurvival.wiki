@@ -46,9 +46,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- LoadVCF("example.vcf")
- LoadVCF("example.vcf", survival = c(TRUE, FALSE, FALSE, TRUE, ...))
- LoadVCF("example.vcf", survival = mySurvVector, verbose = FALSE)
- LoadVCF("example.vcf", only.biallelic = FALSE, only.snp = FALSE)
+ list("\n", "LoadVCF(\"example.vcf\")\n", "LoadVCF(\"example.vcf\", survival = c(TRUE, FALSE, FALSE, TRUE, ...))\n", "LoadVCF(\"example.vcf\", survival = mySurvVector, verbose = FALSE)\n", "LoadVCF(\"example.vcf\", only.biallelic = FALSE, only.snp = FALSE)\n") 
  ``` 
 

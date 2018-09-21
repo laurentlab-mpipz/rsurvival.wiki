@@ -43,8 +43,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- OmitPoorVariants(genotype, 0.15)
- OmitPoorVariants(genotype, 0.2, dp = depth)
- OmitPoorVariants(genotype, 0.2, verbose = FALSE)
+ list("\n", "OmitPoorVariants(genotype, 0.15)\n", "OmitPoorVariants(genotype, 0.2, dp = depth)\n", "OmitPoorVariants(genotype, 0.2, verbose = FALSE)\n") 
  ``` 
 

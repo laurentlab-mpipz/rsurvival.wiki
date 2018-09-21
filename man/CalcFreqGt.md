@@ -53,10 +53,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- CalcFreqGt(genotype)
- CalcFreqGt(genotype, genotypic = FALSE, allelic = TRUE)
- CalcFreqGt(genotype, absolute = FALSE, percentage = TRUE)
- CalcFreqGt(genotype, backup.path = "example.csv")
- CalcFreqGt(genotype, totals= FALSE, min.freq.al = 0.15)
+ list("\n", "CalcFreqGt(genotype)\n", "CalcFreqGt(genotype, genotypic = FALSE, allelic = TRUE)\n", "CalcFreqGt(genotype, absolute = FALSE, percentage = TRUE)\n", "CalcFreqGt(genotype, backup.path = \"example.csv\")\n", "CalcFreqGt(genotype, totals= FALSE, min.freq.al = 0.15)\n") 
  ``` 
 

@@ -34,8 +34,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- ExtractGt(vcf)
- ExtractGt(vcf, min.sample.qual = 0.65, min.variant.qual = 0.4)
- ExtractGt(vcf, min.depth = 4, verbose = FALSE)
+ list("\n", "ExtractGt(vcf)\n", "ExtractGt(vcf, min.sample.qual = 0.65, min.variant.qual = 0.4)\n", "ExtractGt(vcf, min.depth = 4, verbose = FALSE)\n") 
  ``` 
 

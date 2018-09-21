@@ -43,8 +43,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- CalcOddedPick(variant, survival)
- CalcOddedPick(variant, survival, n = 1000)
- CalcOddedPick(variant, survival, verbose = FALSE)
+ list("\n", "CalcOddedPick(variant, survival)\n", "CalcOddedPick(variant, survival, n = 1000)\n", "CalcOddedPick(variant, survival, verbose = FALSE)\n") 
  ``` 
 

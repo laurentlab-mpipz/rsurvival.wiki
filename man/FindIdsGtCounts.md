@@ -30,6 +30,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- FindIdsGtCounts(freq)
+ list("\n", "FindIdsGtCounts(freq)\n") 
  ``` 
 

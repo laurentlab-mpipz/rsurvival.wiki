@@ -13,7 +13,8 @@
 ```r
 AnalyseSplittedExpt(gt.alive, gt.dead, min.freq.al = NULL,
   location.cols = TRUE, deltas = TRUE, p.values = TRUE,
-  genotypic = FALSE, backup.path = NULL)
+  genotypic = FALSE, gt.pop1 = NULL, gt.pop2 = NULL,
+  backup.path = NULL)
 ```
 
 
@@ -28,6 +29,8 @@ Argument      |Description
 ```deltas```     |     If TRUE (default), include columns of differencies between relative allelic frequencies after selection and before selection in the result. Positive value means that the allele is more common in the survivers population.
 ```p.values```     |     If TRUE (default), some probabilities will be included in the result, as well as frequencies
 ```genotypic```     |     If TRUE, will include counts of genotype in the result.
+```gt.pop1```     |     Optional. A genotype matrix. If both `gt.pop1` and `gt.pop2`  are set, will include the W&C FST estimation to the result.
+```gt.pop2```     |     Optional. A genotype matrix. If both `gt.pop1` and `gt.pop2`  are set, will include the W&C FST estimation to the result.
 ```backup.path```     |     Optionnal. A path where backup files can be stored
 
 ## Value
@@ -46,10 +49,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- AnalyseSplittedExpt(gt.alive, gt.dead)
- AnalyseSplittedExpt(gt.alive, gt.dead, min.freq.al = 0.1)
- AnalyseSplittedExpt(gt.alive, gt.dead, location.cols = FALSE)
- AnalyseSplittedExpt(gt.alive, gt.dead, deltas = FALSE, p.values = FALSE)
- AnalyseSplittedExpt(gt.alive, gt.dead, backup.path = "example.csv")
+ list("\n", "AnalyseSplittedExpt(gt.alive, gt.dead)\n", "AnalyseSplittedExpt(gt.alive, gt.dead, min.freq.al = 0.1)\n", "AnalyseSplittedExpt(gt.alive, gt.dead, location.cols = FALSE)\n", "AnalyseSplittedExpt(gt.alive, gt.dead, deltas = FALSE, p.values = FALSE)\n", "AnalyseSplittedExpt(gt.alive, gt.dead, backup.path = \"example.csv\")\n") 
  ``` 
 

@@ -33,7 +33,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- censorLowDepth(genotype, depth, 4)
- censorLowDepth(genotype, depth, 4, verbose = FALSE)
+ list("\n", "censorLowDepth(genotype, depth, 4)\n", "censorLowDepth(genotype, depth, 4, verbose = FALSE)\n") 
  ``` 
 

@@ -29,8 +29,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- SliceDfRows(df, 1)
- SliceDfRows(df, 1:5)
- SliceDfRows(df, c(1,3,5))
+ list("\n", "SliceDfRows(df, 1)\n", "SliceDfRows(df, 1:5)\n", "SliceDfRows(df, c(1,3,5))\n") 
  ``` 
 

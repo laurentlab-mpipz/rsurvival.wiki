@@ -42,9 +42,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- PermutRandSurv(gt, c(TRUE, TRUE, FALSE, ...))
- PermutRandSurv(gt, survival, verbose = FALSE)
- PermutRandSurv(gt, survival, odded.lives = c("HETERO" = 32, "HOMOREF" = 18, ...
- ), odded.samples = list("HETERO" = c(1,3,7,45,141), ...)))
+ list("\n", "PermutRandSurv(gt, c(TRUE, TRUE, FALSE, ...))\n", "PermutRandSurv(gt, survival, verbose = FALSE)\n", "PermutRandSurv(gt, survival, odded.lives = c(\"HETERO\" = 32, \"HOMOREF\" = 18, ...\n", "), odded.samples = list(\"HETERO\" = c(1,3,7,45,141), ...)))\n") 
  ``` 
 

@@ -44,8 +44,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- IterRandomPick(gt, survival)
- IterRandomPick(gt, survival, max.p.neutral = 0.05)
- IterRandomPick(gt, survival, iter = 1000, verbose = FALSE)
+ list("\n", "IterRandomPick(gt, survival)\n", "IterRandomPick(gt, survival, max.p.neutral = 0.05)\n", "IterRandomPick(gt, survival, iter = 1000, verbose = FALSE)\n") 
  ``` 
 
