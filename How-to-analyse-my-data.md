@@ -73,21 +73,21 @@ scaffold00016_25017649                458      -0.023808454       0.023808454
 scaffold00016_25017686                458       0.003144527      -0.003144527
 scaffold00016_25019740                458      -0.007751938       0.007751938
 
-                       weight.gt.HOMOREF weight.gt.HETERO weight.gt.HOMOALT
-scaffold00016_25017346          1.711327        0.9293130         1.0000000
-scaffold00016_25017530          1.000000        0.9572758         0.5189906
-scaffold00016_25017602          1.369126        1.0646428         1.0000000
-scaffold00016_25017649          0.914537        1.0000000         0.7189437
-scaffold00016_25017686          1.000000        1.1296742         0.9595037
-scaffold00016_25019740          1.000000        1.1506601         0.7549787
+                       sel.odd.gt.HOMOREF sel.odd.gt.HETERO sel.odd.gt.HOMOALT
+scaffold00016_25017346           1.711327         0.9293130          1.0000000
+scaffold00016_25017530           1.000000         0.9572758          0.5189906
+scaffold00016_25017602           1.369126         1.0646428          1.0000000
+scaffold00016_25017649           0.914537         1.0000000          0.7189437
+scaffold00016_25017686           1.000000         1.1296742          0.9595037
+scaffold00016_25019740           1.000000         1.1506601          0.7549787
 
-                         p.neutral   p.select       lrt   p.value
-scaffold00016_25017346 0.007393023 0.02447938 2.3945890 0.3020102
-scaffold00016_25017530 0.009945677 0.02724431 2.0154137 0.3650551
-scaffold00016_25017602 0.027297295 0.03479717 0.4854968 0.7844689
-scaffold00016_25017649 0.007465177 0.01691527 1.6359356 0.4413276
-scaffold00016_25017686 0.023149949 0.02625168 0.2514751 0.8818463
-scaffold00016_25019740 0.014467996 0.02358640 0.9774626 0.6134041
+                            p.neutral      p.select          lrt      p.value
+scaffold00016_25017346    0.007393023    0.02447938    2.3945890    0.3020102
+scaffold00016_25017530    0.009945677    0.02724431    2.0154137    0.3650551
+scaffold00016_25017602    0.027297295    0.03479717    0.4854968    0.7844689
+scaffold00016_25017649    0.007465177    0.01691527    1.6359356    0.4413276
+scaffold00016_25017686    0.023149949    0.02625168    0.2514751    0.8818463
+scaffold00016_25019740    0.014467996    0.02358640    0.9774626    0.6134041
 ```
 
 The columns returned by this function can changed using parameters, please see the [documentation](AnalyseExpt).
@@ -100,7 +100,7 @@ As you can see, this function can return a lot of data. Here is some (incomplete
 * Data with a column name prefix by _DELTA_ are differences between a data in the survivers population and in the overall population.
 * _p.neutral_ is the probability that this result is found using a neutral distribution model.
 * _p.select_ is this same probability, but using an odded distribution model.
-* The _weight_ prefixed values are the odds used to calculate _p.select_. They are determined using the absolute genotype frequencies for this variant.
+* The _sel.odd_ prefixed values are the odds used to calculate _p.select_. They are determined using the absolute genotype frequencies for this variant.
 
 # Analyse a splitted genotype matrix
 
