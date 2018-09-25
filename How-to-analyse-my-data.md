@@ -26,7 +26,7 @@ Now you are ready to call an analyse of your experiment.
 
 It is time to introduce the `rsurvival::AnalyseExpt` function. The simplest call to this function is :   
 ```R
-analyse <- AnalyseExpt(gt, surv)
+analysis <- AnalyseExpt(gt, surv)
 ```
 
 This will return you a data frame including allelic frequencies, evolutions of frequencies, probabilities of obtaining this values with a neutral distribution, with an odded distribution, and more...
@@ -34,12 +34,12 @@ This will return you a data frame including allelic frequencies, evolutions of f
 For the readability of this wiki, we will add some optional parameters to the call. A full list of those parameters are at your disposal on the [wiki page dedicated to this function](AnalyseExpt).
 
 ```R
-analyse <- AnalyseExpt(gt, surv, min.freq.al = 0.1, location.cols = FALSE)
+analysis <- AnalyseExpt(gt, surv, min.freq.al = 0.1, location.cols = FALSE)
 ```
 
-This `analyse` data frame contains this data :  
+This `analysis` data frame contains this data :  
 ```
-> head(analyse)
+> head(analysis)
 
                        SURVIVERS.freq.al.REF SURVIVERS.freq.al.ALT
 scaffold00016_25017346             0.2204724             0.7795276
@@ -108,7 +108,7 @@ If your genotype as already been splitted in two genotype matrix (the samples wh
 
 ```R
 splitted.gt <- SplitGt(gt, surv)
-analyse     <- AnalyseSplittedExpt(splitted.gt$alive, splitted.gt.dead)
+analysis     <- AnalyseSplittedExpt(splitted.gt$alive, splitted.gt.dead)
 ```
 
 **Note :** Please pay attention to the fact that the optional parameter `population` has been replaced by two parameters `gt.pop1` and `gt.pop2` in this version of the function.
