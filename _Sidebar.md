@@ -4,4 +4,6 @@
 3. [How to split my data](https://github.com/laurentlab-mpipz/rsurvival/wiki/How-to-split-my-data)
 4. [How to analyse my data](https://github.com/laurentlab-mpipz/rsurvival/wiki/How-to-analyse-my-data)
 5. [How to iterate analysis](https://github.com/laurentlab-mpipz/rsurvival/wiki/How-to-iterate-analysis)
+5. [How to iterate analysis](How-to-iterate-analysis)
+
 
