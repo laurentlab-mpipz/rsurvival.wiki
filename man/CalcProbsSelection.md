@@ -30,7 +30,7 @@ Argument      |Description
  A vector of probabilities : `p_neutral` is the probability to obtain
  this distribution with a random picking process, `p_select` is the
  probability to obtain this distribution with a picking in a biased urn,
- `weights` are the odds used to calculate `p_select` , `lrt` 
+ `odds` are the odds used to calculate `p_select` , `lrt` 
  is the result of the likelyhood test of `p_select` uppon
  `p_neutral` , `p_value` is the probability that the distribution
  is due to positive selection.
@@ -39,7 +39,7 @@ Argument      |Description
 ## Seealso
 
 
- For more information, see [`CalcWeightsPredation`](CalcWeightsPredation) and
+ For more information, see [`CalcOddsPredation`](CalcOddsPredation) and
  [`FindIdsGtCounts`](FindIdsGtCounts) wich this function binds.
 
 

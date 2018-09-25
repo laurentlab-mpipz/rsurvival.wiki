@@ -1,4 +1,4 @@
-# Function `rsurvival::CalcWeightsPredation`
+# Function `rsurvival::CalcOddsPredation`
 
 ## Description
 
@@ -10,7 +10,7 @@
 ## Usage
 
 ```r
-CalcWeightsPredation(freq.alive, freq.all, map.alive = NULL,
+CalcOddsPredation(freq.alive, freq.all, map.alive = NULL,
   map.all = NULL)
 ```
 
@@ -40,6 +40,6 @@ Argument      |Description
 ## Examples
 
 ```r 
- list("\n", "f.alive <- c(17, 3, 15, 1, 36)\n", "f.all  <- c(24, 5, 22, 2, 53)\n", "CalcWeightsPredation(f.alive, f.all)\n") 
+ list("\n", "f.alive <- c(17, 3, 15, 1, 36)\n", "f.all  <- c(24, 5, 22, 2, 53)\n", "CalcOddsPredation(f.alive, f.all)\n") 
  ``` 
 
