@@ -37,7 +37,7 @@ Now `nb.p.neutral.iter` contains a vector of 100 integers.
 A good way to visualise the result of the iterations is to draw the distribution of the number of `p.neutral`values in a plot. We will also add a mark to visualise the count of low `p.neutral` values in our original experiment.
 
 ```R
-# Iterater Random Pick
+# Iterate random picking
 nb.p.neutral.iter <- IterRandPick(gt, sur, max.p.neutral = 0.05, iter = 100)
 
 # Count low p.neutral values in original experiment
@@ -49,7 +49,29 @@ plot(density(nb.p.neutral.iter), main = "Distribution of low p.neutral values", 
 abline(h = nb.p.neutral.expt, col = "red") 
 ```
 
-The plot should look like this:
+The plot should look like this:   
 
+<img src="https://github.com/laurentlab-mpipz/rsurvival/blob/master/img/plot_iterate_rand.svg" align="center" alt="Example plot for random pick iteration" width="600" >    
 
+# Iterate analysis with odded picking
 
+Now you may want to repeat these iterations with odded picking, which means that, for a specific variant, the survival vector will be generated to match the number of survivers of your original experiment for each genotype, rather than being generated randomly. The result could confirm that the variant you specified is responsible for the survival vector you observed in your original experiment.
+
+## Prepare my data
+
+To perform these iterations, you will need:   
+* the exact same data you needed for random picking iterations
+* a `odded.pos`, it is a locus from which the survival odds will be extracted to generate the new survival vector of each iteration
+
+## Call `rsurvival::IterRandPick`
+
+You will need to use the exact same function, but with a new parameter which is `odded.pos`. It must be a string that macth a row name of your genotype matrix. It should normally be the name of the scaffold, then an underscore, then the position of the specified variant. For instance:   
+
+```R
+variant.name <- "scaffold00016_25017346"
+nb.p.neutral.iter <- IterRandPick(gt, surv, odded.pos = variant.name, max.p.neutral = 0.05, iter = 100)
+```
+
+## Show the results
+
+To visualise the results of the iterations you just performed, you can use the same method we used in the first part.
