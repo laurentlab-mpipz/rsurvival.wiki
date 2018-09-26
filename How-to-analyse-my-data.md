@@ -125,4 +125,4 @@ Now, `nb.p.neutral.expt`contains an integer which is the number of variant whith
 
 # What's next ?
 
-If you managed to identify a variant which seems to be responsible for the survival of your samples, you may want to make sure that it is not a random match. See [how to iterate multiple analysis] if it is your concerns.
+If you managed to identify a variant which seems to be responsible for the survival of your samples, you may want to make sure that it is not a random match. See [how to iterate multiple analysis](How-to-iterate-analysis) if it is your concerns.
