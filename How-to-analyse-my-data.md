@@ -113,6 +113,16 @@ analysis     <- AnalyseSplittedExpt(splitted.gt$alive, splitted.gt.dead)
 
 **Note :** Please pay attention to the fact that the optional parameter `population` has been replaced by two parameters `gt.pop1` and `gt.pop2` in this version of the function.
 
+# Count SNPs with a low `p.neutral` value
+
+Variants with a low `p.neutral` value are significant because this value is not likely do be explained by a random sample picking process. As a threshold defining what is a "low" `p.neutral`, let's set `max.p.neutral` to an arbitrary value of 5% for this example.
+
+```R
+nb.p.neutral.expt <- rsurvival::CountSignSnps(analysis, max.p.neutral = 0.05)
+```
+
+Now, `nb.p.neutral.expt`contains an integer which is the number of variant whith a `p.neutral` value lower than `max.p.neutral` for this experiment.
+
 # What's next ?
 
 If you managed to identify a variant which seems to be responsible for the survival of your samples, you may want to make sure that it is not a random match. See [how to iterate multiple analysis] if it is your concerns.
